@@ -1,0 +1,22 @@
+name: Task
+description: A piece of planned work, such as a chore, docs or a spike.
+title: "[Task] "
+labels: ["type: task"]
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: What is true when this is done. Spikes end with a written finding.
+    validations:
+      required: true
+  - type: input
+    id: roadmap
+    attributes:
+      label: Roadmap task
+      placeholder: AIRKT-42
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Context, dependencies, what it waits on.

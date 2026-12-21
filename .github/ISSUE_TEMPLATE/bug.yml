@@ -1,0 +1,68 @@
+name: Bug
+description: Something is broken in code that exists today.
+title: "[Bug] "
+labels: ["type: bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you saw, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: Library version, app versionName, or commit hash.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and Android version
+      placeholder: Infinix X6851B, Android 15
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - runtime
+        - engine
+        - guest
+        - plugin
+        - cli
+        - server
+        - dashboard
+        - demo
+        - performance
+        - security
+        - play-policy
+        - ci
+        - release
+        - bot
+        - not sure
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Logcat or stack trace. Remove tokens, keys and personal data first.
+      render: text
+  - type: input
+    id: roadmap
+    attributes:
+      label: Roadmap task
+      description: The Roadmap ID this bug belongs to, if there is one.
+      placeholder: AIRKT-42
